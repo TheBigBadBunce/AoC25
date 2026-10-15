@@ -1,6 +1,14 @@
-import { day9task1, day9task2, findLargestRectangle, getArea } from ".";
+import {
+  day9task1,
+  day9task2,
+  getAllRectanglesForCoords,
+  getLargestRectangleForRectangles,
+  getArea,
+  sortRectanglesBySize,
+} from ".";
 import { splitCsv } from "../utils/data";
 import { readRows } from "../utils/file";
+import { getLargestRectangleForCoords } from "./deprecated";
 
 describe("Day 9", () => {
   test("Given test data, solves task 1", () => {
@@ -42,14 +50,96 @@ describe("Day 9", () => {
     ).toEqual(9);
   });
 
-  test("Finds the biggest rectangle in an area", () => {
-    expect(findLargestRectangle([])).toEqual(0);
+  test("gets the biggest rectangle in an area", () => {
+    expect(() => getLargestRectangleForCoords([])).toThrow(Error);
     expect(
-      findLargestRectangle([
+      getLargestRectangleForCoords([
         [1, 1],
         [5, 1],
         [3, 4],
       ]),
-    ).toEqual(12);
+    ).toEqual([
+      [1, 1],
+      [3, 4],
+    ]);
+  });
+
+  test("gets the biggest rectangle in a list of rectangles", () => {
+    expect(() => getLargestRectangleForRectangles([])).toThrow(Error);
+    expect(
+      getLargestRectangleForRectangles([
+        [
+          [1, 1],
+          [5, 1],
+        ],
+        [
+          [1, 1],
+          [3, 4],
+        ],
+        [
+          [5, 1],
+          [3, 4],
+        ],
+      ]),
+    ).toEqual([
+      [1, 1],
+      [3, 4],
+    ]);
+  });
+
+  test("Sorts rectangles by size", () => {
+    expect(sortRectanglesBySize([])).toEqual([]);
+    expect(
+      sortRectanglesBySize([
+        [
+          [5, 1],
+          [2, 4],
+        ], // 12
+        [
+          [1, 1],
+          [5, 1],
+        ], // 5
+        [
+          [1, 1],
+          [3, 4],
+        ], // 15
+      ]),
+    ).toEqual([
+      [
+        [5, 1],
+        [2, 4],
+      ], //15
+      [
+        [1, 1],
+        [3, 4],
+      ], // 12
+      [
+        [1, 1],
+        [5, 1],
+      ], // 5
+    ]);
+  });
+
+  test("gets all squares for a set of coordinates", () => {
+    expect(
+      getAllRectanglesForCoords([
+        [1, 1],
+        [5, 1],
+        [3, 4],
+      ]),
+    ).toEqual([
+      [
+        [1, 1],
+        [5, 1],
+      ],
+      [
+        [1, 1],
+        [3, 4],
+      ],
+      [
+        [5, 1],
+        [3, 4],
+      ],
+    ]);
   });
 });
