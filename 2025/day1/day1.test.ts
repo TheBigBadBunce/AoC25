@@ -1,10 +1,10 @@
 import { decodeDoor, rotateDial } from ".";
-import { readBigString, readRows } from "../utils/file";
+import { readRows } from "../../utils/file";
 
 describe("Day 1", () => {
   // No longer valid with click logic
   test.skip("Given test data, solves task 1", () => {
-    const data = readRows("day1/data/test.txt");
+    const data = readRows("2025/day1/data/test.txt");
     const result = decodeDoor(data);
     expect(result).toEqual(3);
   });
@@ -30,7 +30,7 @@ describe("Day 1", () => {
   });
 
   test.skip("Given test data, solves task 2", () => {
-    const data = readRows("day1/data/test.txt");
+    const data = readRows("2025/day1/data/test.txt");
     const result = decodeDoor(data);
     expect(result).toEqual(6);
   });

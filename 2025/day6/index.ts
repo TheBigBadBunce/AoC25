@@ -1,5 +1,5 @@
 import _ from "lodash";
-import { assertNever } from "../utils/types";
+import { assertNever } from "../../utils/types";
 
 type Function = "+" | "*";
 type Calculation = { func: Function; values: number[] };

@@ -1,5 +1,5 @@
 import _ from "lodash";
-import { range, separateDataBlocks } from "../utils/data";
+import { range, separateDataBlocks } from "../../utils/data";
 
 export const day5task1 = (data: string[]) => {
   const { ranges, ids } = tidyData(data);

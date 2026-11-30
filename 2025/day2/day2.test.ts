@@ -1,9 +1,9 @@
 import { compareBlocks, day2, findInvalidIds, splitStringIntoBlocks } from ".";
-import { readBigString } from "../utils/file";
+import { readBigString } from "../../utils/file";
 
 describe("Day 2", () => {
   test.skip("Given test data, solves task", () => {
-    const data = readBigString("day2/data/test.txt");
+    const data = readBigString("2025/day2/data/test.txt");
     const result = day2(data);
     expect(result).toEqual(1227775554);
   });

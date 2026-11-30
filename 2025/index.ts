@@ -1,5 +1,5 @@
-import { printTaskResult } from "./utils/log";
-import { allData } from "./utils/data";
+import { printTaskResult } from "../utils/log";
+import { allData } from "./data";
 import { decodeDoor } from "./day1";
 import { day2 } from "./day2";
 import { day3task1, day3task2 } from "./day3";

@@ -1,11 +1,11 @@
 import _ from "lodash";
-import { findCharacterInstances } from "../utils/string";
+import { findCharacterInstances } from "../../utils/string";
 import {
   countInstances,
   pushMultiple,
   removeDuplicateElements,
   removeMultipleValues,
-} from "../utils/array";
+} from "../../utils/array";
 
 export const day7task1 = (data: string[]) => {
   // find starting beams

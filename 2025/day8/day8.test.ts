@@ -20,8 +20,8 @@ import {
   sortPoints,
   squareDiffs,
 } from ".";
-import { splitCsv } from "../utils/data";
-import { readRows } from "../utils/file";
+import { splitCsv } from "../../utils/data";
+import { readRows } from "../../utils/file";
 import {
   basicState,
   firstConnection,
@@ -33,7 +33,7 @@ import {
 import { Circuit } from "./types";
 import _ from "lodash";
 
-const testData = splitCsv(readRows("day8/data/test.txt"));
+const testData = splitCsv(readRows("2025/day8/data/test.txt"));
 
 describe("Day 8", () => {
   beforeEach(() => resetLastId());

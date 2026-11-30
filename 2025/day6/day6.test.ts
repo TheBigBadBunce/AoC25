@@ -9,24 +9,24 @@ import {
   multiply,
   parseRowToInt,
 } from ".";
-import { separateStringGrid } from "../utils/data";
-import { readRows } from "../utils/file";
+import { separateStringGrid } from "../../utils/data";
+import { readRows } from "../../utils/file";
 
 describe("Day 6", () => {
   test("Given test data, solves task 1", () => {
-    const data = separateStringGrid(readRows("day6/data/test.txt"));
+    const data = separateStringGrid(readRows("2025/day6/data/test.txt"));
     const result = day6task1(data);
     expect(result).toEqual(4277556);
   });
 
   test("Given test data, solves task 2", () => {
-    const data = readRows("day6/data/test.txt");
+    const data = readRows("2025/day6/data/test.txt");
     const result = day6task2(data);
     expect(result).toEqual(3263827);
   });
 
   test("Builds calculations correctly (horizontal)", () => {
-    const data = separateStringGrid(readRows("day6/data/test.txt"));
+    const data = separateStringGrid(readRows("2025/day6/data/test.txt"));
     expect(buildCalculationsHorizontal(data)).toEqual([
       { func: "*", values: [123, 45, 6] },
       { func: "+", values: [328, 64, 98] },

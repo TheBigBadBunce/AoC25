@@ -7,24 +7,24 @@ import {
   findSourcesDirect,
   findSplitters,
 } from ".";
-import { readRows } from "../utils/file";
+import { readRows } from "../../utils/file";
 import { findActivatedSplitters } from "./deprecated";
 
 describe("Day 7", () => {
   test("Given test data, solves task 1", () => {
-    const data = readRows("day7/data/test.txt");
+    const data = readRows("2025/day7/data/test.txt");
     const result = day7task1(data);
     expect(result).toEqual(21);
   });
 
   test("Given test data, solves task 2 with brute force", () => {
-    const data = readRows("day7/data/test.txt");
+    const data = readRows("2025/day7/data/test.txt");
     const result = day7task2BruteForce(data);
     expect(result).toEqual(40);
   });
 
   test("Given test data, solves task 2 without brute force", () => {
-    const data = readRows("day7/data/test.txt");
+    const data = readRows("2025/day7/data/test.txt");
     const result = day7task2(data);
     expect(result).toEqual(40);
   });

@@ -10,8 +10,8 @@
     "example": "example"
   },
   "scripts": {
-    "test": "jest --watchAll --runInBand --testPathIgnorePatterns='/node_modules/|/example/'",
-    "day": "tsx index.ts"
+    "test": "jest --runInBand",
+    "2025": "tsx 2025/index.ts"
   },
   "devDependencies": {
     "@babel/core": "^7.28.5",

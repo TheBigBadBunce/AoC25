@@ -16,25 +16,25 @@ import {
   fillArea,
   rectangleIsTruthy,
 } from ".";
-import { splitCsv } from "../utils/data";
-import { readRows } from "../utils/file";
+import { splitCsv } from "../../utils/data";
+import { readRows } from "../../utils/file";
 import { getDirectionOfLine, getLargestRectangleForCoords } from "./deprecated";
 
 describe("Day 9", () => {
   test("Given test data, solves task 1", () => {
-    const data = splitCsv(readRows("day9/data/test.txt"));
+    const data = splitCsv(readRows("2025/day9/data/test.txt"));
     const result = day9task1(data);
     expect(result).toEqual(50);
   });
 
   test("Given test data, solves task 2", () => {
-    const data = splitCsv(readRows("day9/data/test.txt"));
+    const data = splitCsv(readRows("2025/day9/data/test.txt"));
     const result = day9task2(data, 15, [8, 2]);
     expect(result).toEqual(24);
   });
 
   test("Draws a circle of tiles from initial coordinates", () => {
-    const coords = splitCsv(readRows("day9/data/test.txt"));
+    const coords = splitCsv(readRows("2025/day9/data/test.txt"));
     const result = drawLoop({ coords, size: [14, 9] });
     expect(result).toEqual([
       [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],

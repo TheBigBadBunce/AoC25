@@ -10,23 +10,23 @@ import {
   parseDigit,
   parseDigitArray,
 } from ".";
-import { readBigString, readRows } from "../utils/file";
+import { readBigString, readRows } from "../../utils/file";
 
 describe("Day 3", () => {
   test("Given real data, solves task 1", () => {
-    const data = readRows("day3/data/data.txt");
+    const data = readRows("2025/day3/data/data.txt");
     const result = day3task1(data);
     expect(result).toEqual(16842);
   });
 
   test("Given test data, solves task 1", () => {
-    const data = readRows("day3/data/test.txt");
+    const data = readRows("2025/day3/data/test.txt");
     const result = day3task1(data);
     expect(result).toEqual(357);
   });
 
   test("Given test data, solves task 2", () => {
-    const data = readRows("day3/data/test.txt");
+    const data = readRows("2025/day3/data/test.txt");
     const result = day3task2(data);
     expect(result).toEqual(3121910778619);
   });

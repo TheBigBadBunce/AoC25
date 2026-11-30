@@ -10,19 +10,19 @@ import {
   removeRolls,
   getAllAvailableRolls,
 } from ".";
-import { readBigString, readRows } from "../utils/file";
+import { readBigString, readRows } from "../../utils/file";
 
 const testGrid = ["abcde", "fghij", "klmno", "pqrst", "uvwxy"];
 
 describe("Day 4", () => {
   test("Given test data, solves task 1", () => {
-    const data = readRows("day4/data/test.txt");
+    const data = readRows("2025/day4/data/test.txt");
     const result = getAvailableRolls(data);
     expect(result).toHaveLength(13);
   });
 
   test("Given test data, solves task 2", () => {
-    const data = readRows("day4/data/test.txt");
+    const data = readRows("2025/day4/data/test.txt");
     const result = getAllAvailableRolls(data);
     expect(result).toEqual(43);
   });

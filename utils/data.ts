@@ -26,18 +26,3 @@ export const separateStringGrid = (data: string[], separator: string = " ") => {
 
 export const splitCsv = (data: string[]) =>
   data.filter((row) => !!row).map((row) => row.split(",").map((datum) => parseInt(datum)));
-const day6 = readRows("day6/data/data.txt");
-const day8 = readRows("day8/data/data.txt");
-const day9 = readRows("day9/data/data.txt");
-
-export const allData = {
-  day1: readRows("day1/data/data.txt"),
-  day2: readBigString("day2/data/data.txt"),
-  day3: readRows("day3/data/data.txt"),
-  day4: readRows("day4/data/data.txt"),
-  day5: readRows("day5/data/data.txt"),
-  day6: { grid: separateStringGrid(day6), rows: day6 },
-  day7: readRows("day7/data/data.txt"),
-  day8: splitCsv(day8),
-  day9: splitCsv(day9),
-};

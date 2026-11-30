@@ -1,6 +1,6 @@
 import _ from "lodash";
-import { forEachCharacter } from "../utils/string";
-import { assertNever } from "../utils/types";
+import { forEachCharacter } from "../../utils/string";
+import { assertNever } from "../../utils/types";
 
 const directions = [
   "up",

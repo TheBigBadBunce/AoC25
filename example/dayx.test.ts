@@ -3,13 +3,13 @@ import { readRows } from "../utils/file";
 
 describe("Day X", () => {
   test.skip("Given test data, solves task 1", () => {
-    const data = readRows("dayX/data/test.txt");
+    const data = readRows("2025/dayX/data/test.txt");
     const result = dayXtask1(data);
     expect(result).toEqual(undefined);
   });
 
   test.skip("Given test data, solves task 2", () => {
-    const data = readRows("dayX/data/test.txt");
+    const data = readRows("2025/dayX/data/test.txt");
     const result = dayXtask2(data);
     expect(result).toEqual(undefined);
   });

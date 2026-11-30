@@ -10,17 +10,17 @@ import {
   mergeOverlappingRanges,
   readRange,
 } from ".";
-import { readRows } from "../utils/file";
+import { readRows } from "../../utils/file";
 
 describe("Day 5", () => {
   test("Given test data, solves task 1", () => {
-    const data = readRows("day5/data/test.txt");
+    const data = readRows("2025/day5/data/test.txt");
     const result = day5task1(data);
     expect(result).toEqual(3);
   });
 
   test("Given test data, solves task 2", () => {
-    const data = readRows("day5/data/test.txt");
+    const data = readRows("2025/day5/data/test.txt");
     const bruteForceResult = day5task2bruteForce(data);
     expect(bruteForceResult).toEqual(14);
     const rangeResult = day5task2ranges(data);
