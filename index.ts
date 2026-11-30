@@ -48,3 +48,6 @@ printTaskResult(8, 1, "Add up connections", () => day8task1(allData.day8, 1000, 
 printTaskResult(8, 2, "Connect everything to the wall", () => day8task2(allData.day8));
 // Day 9
 printTaskResult(9, 1, "Find big squares", () => day9task1(allData.day9));
+printTaskResult(9, 1, "Find big squares in a zone", () =>
+  day9task2(allData.day9, 100000, [97614, 50360]),
+);

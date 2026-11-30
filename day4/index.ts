@@ -12,7 +12,7 @@ const directions = [
   "upleft",
   "downleft",
 ] as const;
-type Direction = (typeof directions)[number];
+export type Direction8 = (typeof directions)[number];
 
 export type Point = [number, number];
 
@@ -121,7 +121,7 @@ export const getAdjacentCharacter = ({
   increment = 1,
 }: {
   data: string[];
-  direction: Direction;
+  direction: Direction8;
   startPoint: Point;
   increment?: number;
 }): string | null => {

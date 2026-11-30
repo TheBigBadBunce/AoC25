@@ -21,3 +21,15 @@ export const countInstances = <T>(input: T[], value: T) => {
 
 export const pushMultiple = <T>(input: T[], value: T, count: number) =>
   input.push(...Array(count).fill(value));
+
+export const forEachPair = <T>(arr: T[], callback: (a: T, b: T) => void) => {
+  arr.forEach((value, index, array) => {
+    if (index === 0) {
+      return;
+    }
+    const a = array[index - 1];
+    const b = value;
+
+    callback(a, b);
+  });
+};
